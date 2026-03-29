@@ -1,0 +1,5 @@
+- hosts: all
+  become: yes
+  tasks:
+    - apt: name=nginx state=present
+    - systemd: name=nginx enabled=yes state=started
